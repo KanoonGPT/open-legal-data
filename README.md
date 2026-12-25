@@ -62,7 +62,7 @@ The other three dataset cards do not list separate upstream acknowledgements at 
 
 ## Contact
 
-KanoonGPT Support — public contact email: **TO CONFIRM**.
+KanoonGPT Support — **support@kanoongpt.in**.
 
 ## Notes
 

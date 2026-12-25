@@ -9,7 +9,7 @@ This repository is a directory and index for the KanoonGPT Open Legal Data Initi
 | Dataset | What it contains | Format | License |
 |---|---|---|---|
 | [Indian Case Laws](https://huggingface.co/datasets/KanoonGPT/indian-case-laws) | 17.1M Indian case-law records; Supreme Court of India + 25 High Courts; 1950–2026 (rolling) | Parquet (10.9 GB, 80 files) | Apache-2.0 |
-| [Indian Legal Documents](https://huggingface.co/datasets/KanoonGPT/indian-legal-documents) | 35,851 Indian legal documents — Acts, Rules, Notifications, Circulars, Orders, Regulations, Guidelines, Ordinances, Schemes, Manuals, Policies and similar instruments; 1970–2026 | Parquet (471 MB, 12 files) | Apache-2.0 |
+| [Indian Legal Documents](https://huggingface.co/datasets/KanoonGPT/indian-legal-documents) | 35,845 Indian legal documents — Acts, Rules, Notifications, Circulars, Orders, Regulations, Guidelines, Ordinances, Schemes, Manuals, Policies and similar instruments; 1970–2026 | Parquet (471 MB, 8 files) | Apache-2.0 |
 | [IndiaCode OCR Text Blocks](https://huggingface.co/datasets/KanoonGPT/indiacode-text-blocks) | OCR text blocks from IndiaCode; 1793–2026; 427,509,192 tokens | Parquet, one file per year | Apache-2.0 |
 | [Supreme Court of India Case Law OCR Text Blocks](https://huggingface.co/datasets/KanoonGPT/india-supreme-court-case-law-text-blocks) | OCR text extracted from Supreme Court of India judgment PDFs, organized by year | Parquet | Apache-2.0 |
 

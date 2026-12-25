@@ -25,8 +25,8 @@ The datasets are hosted on Hugging Face. This file summarizes the schema and cov
 ## Indian Legal Documents
 
 - Hugging Face: https://huggingface.co/datasets/KanoonGPT/indian-legal-documents
-- Coverage: 35,851 Indian legal documents; parsed issue dates from 1970 to 2026 (some machine-extracted date outliers are also present)
-- Size: 471 MB Parquet, 12 files
+- Coverage: 35,845 Indian legal documents; parsed issue dates from 1970 to 2026 (some machine-extracted date outliers are also present)
+- Size: 471 MB Parquet, 8 files
 - Format: Parquet, sharded under `data/train-*.parquet`
 - License: Apache-2.0
 - Content: Acts, Rules, Notifications, Circulars, Orders, Regulations, Guidelines, Ordinances, Schemes, Manuals, Policies and other legal or quasi-legal government documents. Each row is one legal document with minimal public metadata and cleaned text. Source URLs and internal scraping provenance are intentionally not included in the public release.

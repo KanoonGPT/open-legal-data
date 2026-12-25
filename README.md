@@ -35,7 +35,7 @@ Or download the Parquet files directly from the dataset page on Hugging Face:
 
 ## Links
 
-- Hugging Face collection: https://huggingface.co/collections/KanoonGPT/open-legal-data-initiative-6b2e9042974774185cb9c7ba
+- Hugging Face collection: https://huggingface.co/collections/KanoonGPT/open-legal-data-initiative
 - Hugging Face organization: https://huggingface.co/KanoonGPT
 - Open Legal Data Initiative page: https://kanoongpt.in/open-initiative/
 - Free IPC↔BNS converter: https://kanoongpt.in/tools/ipc-to-bns/

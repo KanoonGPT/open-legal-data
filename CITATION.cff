@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository or the datasets it indexes, please cite it as below."
+title: "KanoonGPT Open Legal Data Initiative"
+type: dataset
+abstract: >-
+  Index of the KanoonGPT Open Legal Data Initiative: Apache-2.0 Indian legal
+  datasets released as Parquet on Hugging Face. Includes Indian Case Laws
+  (17.1M Indian case-law records from the Supreme Court of India and 25 High
+  Courts, 1950-2026) and Indian Legal Documents (35,851 Indian legal documents
+  such as Acts, Rules, Notifications and Orders, 1970-2026). This repository
+  is an index only; the datasets are hosted on Hugging Face.
+authors:
+  - name: "KanoonGPT Support"
+license: Apache-2.0
+repository-code: "https://github.com/KanoonGPT/open-legal-data"
+url: "https://kanoongpt.in/open-initiative/"
+keywords:
+  - law
+  - legal
+  - india
+  - case-law
+  - statutes
+  - open-data
+  - legal-ai
+date-released: 2026-12-25

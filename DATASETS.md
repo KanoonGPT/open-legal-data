@@ -1,6 +1,6 @@
 # Datasets
 
-The datasets are hosted on Hugging Face. This file summarizes the schema and coverage stated on each dataset card. Total sizes and counts that are not on the cards come from the KanoonGPT Open Legal Data Initiative fact sheet. All four datasets are public, ungated and licensed **Apache-2.0**.
+The datasets are hosted on Hugging Face. This file summarizes the schema and coverage stated on each dataset card. Total sizes and counts that are not on the cards come from the KanoonGPT Open Legal Data Initiative fact sheet. All four datasets are public and ungated. Indian Case Laws is licensed **CC BY 4.0** for upstream data (with KanoonGPT packaging/schema additions Apache-2.0 where separable); the other three datasets are licensed **Apache-2.0**.
 
 ## Indian Case Laws
 
@@ -8,8 +8,8 @@ The datasets are hosted on Hugging Face. This file summarizes the schema and cov
 - Coverage: 1950–2026 (rolling; new judgments are added continuously); Supreme Court of India + 25 High Courts
 - Size: 17.1M case-law records; 10.9 GB Parquet, 80 files
 - Format: Parquet
-- License: Apache-2.0
-- Content: structured metadata for Indian court judgments, with flattened columns for search, filtering and analytics plus normalized source payloads for auditability. Many records include public source links to the underlying JSON and judgment PDF artifacts.
+- License: CC BY 4.0 (upstream data); KanoonGPT packaging/schema additions Apache-2.0 where separable
+- Content: structured case metadata for Indian court judgments (not full judgment texts), with flattened columns for search, filtering and analytics plus normalized source payloads for auditability. Many records include public source links to the underlying JSON and to the original judgment PDFs in S3, including `source_pdf_s3_url`, where available.
 - Card variants: `sample` (available), `structured` (rolling release), `full` (listed as coming soon)
 - Card schema fields:
   - Identity: `id`, `case_metadata_id`, `dataset_source`, `parser_record_id`, `ingestion_split`
@@ -20,7 +20,7 @@ The datasets are hosted on Hugging Face. This file summarizes the schema and cov
   - Provenance: `source_relative_path`, `source_path_year`, `source_path_court_code`, `source_path_bench`, `source_filename`, `source_json_s3_url`, `source_pdf_s3_url`, `language_codes`
   - Search, parser and quality: `indexable_text`, `headnote_text`, `normalized_record_json`, `parser_json`, `quality_json`, `created_at`, `updated_at`
   - In exported Parquet files, `normalized_record_json`, `parser_json` and `quality_json` are serialized as JSON strings.
-- Acknowledgement on card: built from public Indian court judgment data sourced from the eCourts judgments ecosystem and mirrored through the AWS Open Data releases for Indian High Court and Indian Supreme Court judgments. Thanks to Pradeep Vanga and contributors to the open court-data ecosystem, vanga/indian-high-court-judgments, vanga/indian-supreme-court-judgments, and AWS / Registry of Open Data on AWS.
+- Acknowledgement on card: built from public Indian court judgment data sourced from the eCourts judgments ecosystem and mirrored through the AWS Open Data releases for Indian High Court and Indian Supreme Court judgments. Those upstream AWS Open Data court datasets are licensed CC BY 4.0. Thanks to Pradeep Vanga and contributors to the open court-data ecosystem, vanga/indian-high-court-judgments, vanga/indian-supreme-court-judgments, and AWS / Registry of Open Data on AWS.
 
 ## Indian Legal Documents
 

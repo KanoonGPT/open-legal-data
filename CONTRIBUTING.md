@@ -21,4 +21,4 @@ This repository is a directory and index. The datasets live on Hugging Face, not
 - **No PII.** Do not include personal data, confidential information or sensitive details about any person in issues, pull requests or examples.
 - **Use canonical links.** Link to canonical `https://` URLs without tracking parameters (no UTM tags or shorteners).
 - **No marketing claims.** Describe datasets neutrally and avoid unsupported claims such as "largest" or "official".
-- **Licensing:** all datasets are licensed under Apache-2.0. Do not suggest or imply a different license.
+- **Licensing:** check the Hugging Face dataset card for each dataset's license. Indian Case Laws is CC BY 4.0 for upstream data, with KanoonGPT packaging/schema additions Apache-2.0 where separable; Indian Legal Documents, IndiaCode OCR Text Blocks, and Supreme Court of India Case Law OCR Text Blocks are Apache-2.0. Do not suggest or imply a different license without linking to a verifiable source.
